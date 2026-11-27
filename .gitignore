@@ -1,0 +1,12 @@
+.lake/
+checked/
+__pycache__/
+*.py[cod]
+*.olean
+*.ilean
+*.trace
+.DS_Store
+Thumbs.db
+~$*
+.env
+.env.*

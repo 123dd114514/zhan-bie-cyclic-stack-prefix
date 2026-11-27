@@ -1,0 +1,122 @@
+{
+  "checks": "all permutations; reference (all triples) through n=7; source Figure 3",
+  "rows": [
+    {
+      "n": 1,
+      "inputs": 1,
+      "best_prefix": 1,
+      "number_of_winning_outputs": 1,
+      "unique_output": [
+        1
+      ]
+    },
+    {
+      "n": 2,
+      "inputs": 2,
+      "best_prefix": 2,
+      "number_of_winning_outputs": 1,
+      "unique_output": [
+        1,
+        2
+      ]
+    },
+    {
+      "n": 3,
+      "inputs": 6,
+      "best_prefix": 1,
+      "number_of_winning_outputs": 1,
+      "unique_output": [
+        1,
+        3,
+        2
+      ]
+    },
+    {
+      "n": 4,
+      "inputs": 24,
+      "best_prefix": 2,
+      "number_of_winning_outputs": 1,
+      "unique_output": [
+        1,
+        2,
+        4,
+        3
+      ]
+    },
+    {
+      "n": 5,
+      "inputs": 120,
+      "best_prefix": 2,
+      "number_of_winning_outputs": 1,
+      "unique_output": [
+        1,
+        2,
+        5,
+        4,
+        3
+      ]
+    },
+    {
+      "n": 6,
+      "inputs": 720,
+      "best_prefix": 3,
+      "number_of_winning_outputs": 1,
+      "unique_output": [
+        1,
+        2,
+        3,
+        6,
+        5,
+        4
+      ]
+    },
+    {
+      "n": 7,
+      "inputs": 5040,
+      "best_prefix": 3,
+      "number_of_winning_outputs": 1,
+      "unique_output": [
+        1,
+        2,
+        3,
+        7,
+        6,
+        5,
+        4
+      ]
+    },
+    {
+      "n": 8,
+      "inputs": 40320,
+      "best_prefix": 4,
+      "number_of_winning_outputs": 1,
+      "unique_output": [
+        1,
+        2,
+        3,
+        4,
+        8,
+        7,
+        6,
+        5
+      ]
+    },
+    {
+      "n": 9,
+      "inputs": 362880,
+      "best_prefix": 4,
+      "number_of_winning_outputs": 1,
+      "unique_output": [
+        1,
+        2,
+        3,
+        4,
+        9,
+        8,
+        7,
+        6,
+        5
+      ]
+    }
+  ]
+}

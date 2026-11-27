@@ -1,0 +1,36 @@
+name: Verify proofs
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check published file hashes
+        run: python3 scripts/verify_manifest.py
+      - name: Independent finite computation
+        run: python3 verify.py --max-n 9
+      - name: Install Elan
+        shell: bash
+        run: |
+          curl --fail --silent --show-error --location https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -o /tmp/elan-init.sh
+          sh /tmp/elan-init.sh -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Fetch pinned mathematical dependencies
+        working-directory: formal
+        run: lake exe cache get Mathlib.Data.List.Sort Mathlib.Data.List.Range
+      - name: Compile and audit all own Lean modules
+        working-directory: formal
+        run: lake env python3 ../scripts/check_lean.py
+      - name: Upload verification summary
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: verification-summary
+          path: formal/checked/verification-summary.json
+          if-no-files-found: ignore

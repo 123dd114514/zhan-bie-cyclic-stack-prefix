@@ -1,0 +1,24 @@
+Started: 2026-11-27T13:53:22.4042231+08:00
+Project: D:\大肥鱼专用\Zhan–Bie 连续循环避模式栈的最长恒等前缀猜想\Lean
+mathlib: fabf563a7c95a166b8d7b6efca11c8b4dc9d911f
+Lean (version 4.31.0, x86_64-w64-windows-gnu, commit 68218e876d2a38b1985b8590fff244a83c321783, Release)
+Source SHA-256 Prefix.lean = fd030e977fe78d3b2a9b2db962cb638857a32c9ece07983bf81da3b103fc369a
+conjecture_two : ∀ (n : ℕ) (y : List ℕ), Best n y ↔ y = target n
+'ZhanBie2.conjecture_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean Prefix exit 0
+Source SHA-256 Audit.lean = a669258949ebb8ae94874b5be49eb94a4413fb442edf3d7587046ea1e8a8df30
+literal_conjecture_two : ∀ (n : ℕ) (y : List ℕ),
+  ((∃ w, w.Perm (List.range' 1 n) ∧ run w [] = y) ∧
+      ∀ (z : List ℕ),
+        (∃ w, w.Perm (List.range' 1 n) ∧ run w [] = z) → common (List.range' 1 n) z ≤ common (List.range' 1 n) y) ↔
+    y = List.range' 1 (n / 2) ++ (List.range' (1 + n / 2) (n - n / 2)).reverse
+optimum_length : ∀ (n : ℕ), common (IdWord n) (target n) = if n ≤ 2 then n else n / 2
+'ZhanBie2.optimum_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZhanBie2.literal_conjecture_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean Audit exit 0
+replaying Prefix
+leanchecker Prefix exit 0
+replaying Audit
+leanchecker Audit exit 0
+Completed: 2026-11-27T13:53:56.0938550+08:00
+PASS: both source files compiled and both module replays succeeded.

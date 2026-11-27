@@ -1,0 +1,23 @@
+[
+  {
+    "title": "Cyclic-Pattern-Avoiding Stacks",
+    "citations_reported_by_this_index": 0,
+    "url": "https://api.datacite.org/dois/10.5281/zenodo.18154216",
+    "note": "This is a repository DOI, not comprehensive citation coverage."
+  },
+  {
+    "url": "https://www.trureturing.org/research/",
+    "error": "Response status code does not indicate success: 404 (Not Found)."
+  },
+  {
+    "title": "Cyclic-Pattern-Avoiding Stacks",
+    "openalex_cited_by_count": 1,
+    "count": null,
+    "url": "https://api.openalex.org/works/https://doi.org/10.5281/zenodo.18154216",
+    "citations": null
+  },
+  {
+    "url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.5281/zenodo.18154216?fields=title,citationCount,citations.title",
+    "error": "Response status code does not indicate success: 404 (Not Found)."
+  }
+]

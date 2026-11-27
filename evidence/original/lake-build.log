@@ -1,0 +1,13 @@
+ℹ [563/565] Built Prefix (7.0s)
+info: Prefix.lean:451:0: conjecture_two : ∀ (n : ℕ) (y : List ℕ), Best n y ↔ y = target n
+info: Prefix.lean:452:0: 'ZhanBie2.conjecture_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [564/565] Built Audit (6.0s)
+info: Audit.lean:60:0: literal_conjecture_two : ∀ (n : ℕ) (y : List ℕ),
+  ((∃ w, w.Perm (List.range' 1 n) ∧ run w [] = y) ∧
+      ∀ (z : List ℕ),
+        (∃ w, w.Perm (List.range' 1 n) ∧ run w [] = z) → common (List.range' 1 n) z ≤ common (List.range' 1 n) y) ↔
+    y = List.range' 1 (n / 2) ++ (List.range' (1 + n / 2) (n - n / 2)).reverse
+info: Audit.lean:61:0: optimum_length : ∀ (n : ℕ), common (IdWord n) (target n) = if n ≤ 2 then n else n / 2
+info: Audit.lean:62:0: 'ZhanBie2.optimum_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:63:0: 'ZhanBie2.literal_conjecture_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (565 jobs).
